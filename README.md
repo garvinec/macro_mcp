@@ -136,13 +136,13 @@ Here's an example prompt you can copy and paste to test the Macro MCP server:
 I am trying to eat 2000 calories a day, 148 gram of protein, 88 gram of fat, and 151 gram of carbs.
 
 Here are the list of foods that I have:
-* Organic Broccoli Florets By Kirkland Signature * *
-* Sockeye Salmon By Kirkland * *
-* Haas Avocado * *
-* Thai Hom Mali Jasmine Rice by Kirkland Signature * *
-* Reduced Fat Milk by Kirkland Signature * *
-* Creatine By Orgain * *
-* Organic Chicken Breasts Boneless and Skinless by Kirkland * *
+* Organic Broccoli Florets By Kirkland Signature
+* Sockeye Salmon By Kirkland
+* Haas Avocado
+* Thai Hom Mali Jasmine Rice by Kirkland Signature
+* Reduced Fat Milk by Kirkland Signature
+* Creatine By Orgain
+* Organic Chicken Breasts Boneless and Skinless by Kirkland
 * Banana
 * Kirkland Ground Beef
 
